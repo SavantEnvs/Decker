@@ -1,0 +1,10 @@
+project: savantenvs/Decker
+target: datablock
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/datablock/testsuite
+
+cmds:
+  - cmd: /mayhem/c/build/fuzz/fuzz_datablock
+    libfuzzer: true
+    timeout: 10

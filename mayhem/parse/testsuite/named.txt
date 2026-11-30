@@ -1,0 +1,2 @@
+%[name]s:%[age]i
+bob:23

@@ -1,0 +1,10 @@
+project: savantenvs/Decker
+target: parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/parse/testsuite
+
+cmds:
+  - cmd: /mayhem/c/build/fuzz/fuzz_parse
+    libfuzzer: true
+    timeout: 10

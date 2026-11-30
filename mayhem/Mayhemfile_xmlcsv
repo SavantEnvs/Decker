@@ -1,0 +1,10 @@
+project: savantenvs/Decker
+target: xmlcsv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/xmlcsv/testsuite
+
+cmds:
+  - cmd: /mayhem/c/build/fuzz/fuzz_xmlcsv
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,10 @@
+project: savantenvs/Decker
+target: deck
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/deck/testsuite
+
+cmds:
+  - cmd: /mayhem/c/build/fuzz/fuzz_deck
+    libfuzzer: true
+    timeout: 10

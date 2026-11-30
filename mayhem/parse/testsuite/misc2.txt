@@ -1,0 +1,2 @@
+%q %v %u %l %c %o
+"quoted\n" foo UPPER lower 12 10
