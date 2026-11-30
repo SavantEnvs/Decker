@@ -1,0 +1,10 @@
+project: savantenvs/Decker
+target: lil
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lil/testsuite
+
+cmds:
+  - cmd: /mayhem/c/build/fuzz/fuzz_lil
+    libfuzzer: true
+    timeout: 10
